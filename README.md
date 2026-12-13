@@ -34,7 +34,7 @@ software and research.
 
 ## Overview
 
-- Based in New Jersey
+- Based in Texas
 - Portfolio: [awnon.netlify.app](https://awnon.netlify.app/)
 - Email:
   [Email 1](mailto:awnonbhowmik256@gmail.com) | [Email 2](mailto:awnonbhowmik@outlook.com)
