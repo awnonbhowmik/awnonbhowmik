@@ -68,11 +68,31 @@ modeling. I aim to make my analyses easy for others to reproduce.
 
 ## Broader Impact
 
-- **Quora** · 4.3k answers · 6.1k followers combined ·
-  [Old profile](https://www.quora.com/profile/Awnon-Bhowmik) ·
-  [New profile](https://www.quora.com/profile/%E0%A6%85%E0%A6%A8%E0%A6%A8-%E0%A6%AD%E0%A7%8C%E0%A6%AE%E0%A6%BF%E0%A6%95-Awnon-Bhowmik)
-- [Mathematics Stack Exchange](https://math.stackexchange.com/users/515900/awnon-bhowmik) ·
-  66 answers · 28k reached
+### Quora
+
+4.3k answers · 6.1k followers combined
+
+- Answers span calculus, linear algebra, number theory, and computer science
+- Top Writer in Calculus, Integration, Linear Algebra, and related subjects
+- Featured in Quora Digest
+- Recognized as a subject-matter authority by platform and community
+- Answers consistently upvoted and cited as reference material by students and educators
+
+[Old Quora profile](https://www.quora.com/profile/Awnon-Bhowmik) · [New Quora profile](https://www.quora.com/profile/%E0%A6%85%E0%A6%A8%E0%A6%A8-%E0%A6%AD%E0%A7%8C%E0%A6%AE%E0%A6%BF%E0%A6%95-Awnon-Bhowmik)
+
+<img src="https://awnon.netlify.app/outreach-logos/math-stack-exchange.webp" alt="Mathematics Stack Exchange logo" width="40">
+
+### Mathematics Stack Exchange
+
+66 answers · 28k reached
+
+- Answers span undergraduate and graduate mathematics
+- Addressed problems in real analysis, abstract algebra, number theory, and discrete mathematics
+- Engaged with both student and research-level questions, bridging theory and application
+- Received consistent upvotes and positive feedback from students and researchers worldwide
+- Contributions reflect depth aligned with academic research in pure and applied mathematics
+
+[Mathematics Stack Exchange profile](https://math.stackexchange.com/users/515900/awnon-bhowmik)
 
 ---
 
