@@ -71,8 +71,8 @@ modeling. I aim to make my analyses easy for others to reproduce.
 <table>
   <thead>
     <tr>
-      <th align="left"><img src="https://awnon.netlify.app/outreach-logos/quora.webp" alt="" width="24" height="24"> Quora</th>
-      <th align="left"><img src="https://awnon.netlify.app/outreach-logos/math-stack-exchange.webp" alt="" width="24" height="24"> Mathematics Stack Exchange</th>
+      <th align="left">Quora</th>
+      <th align="left">Mathematics Stack Exchange</th>
     </tr>
   </thead>
   <tbody>
