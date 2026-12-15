@@ -68,11 +68,11 @@ modeling. I aim to make my analyses easy for others to reproduce.
 
 ## Broader Impact
 
-- [Quora](https://www.quora.com/profile/Awnon-Bhowmik) · 3,500+ answers,
-  4,000+ followers, and Top Writer in calculus, integration, and linear algebra.
-  Featured in Quora Digest.
+- **Quora** · 4.3k answers · 6.1k followers combined ·
+  [Old profile](https://www.quora.com/profile/Awnon-Bhowmik) ·
+  [New profile](https://www.quora.com/profile/%E0%A6%85%E0%A6%A8%E0%A6%A8-%E0%A6%AD%E0%A7%8C%E0%A6%AE%E0%A6%BF%E0%A6%95-Awnon-Bhowmik)
 - [Mathematics Stack Exchange](https://math.stackexchange.com/users/515900/awnon-bhowmik) ·
-  50+ answers and the Enthusiast badge.
+  66 answers · 28k reached
 
 ---
 
