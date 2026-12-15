@@ -31,9 +31,8 @@ teacher for the New York City Department of Education.
 ## Research and Reproducibility
 
 My broader research interests include applied cryptography,
-machine learning for threat prediction, and data analysis for
-scientific and public-interest questions. I aim to make my
-analyses easy for others to reproduce.
+privacy-preserving machine learning, and applied mathematical
+modeling. I aim to make my analyses easy for others to reproduce.
 
 ## Research Themes
 <center>
@@ -69,11 +68,11 @@ analyses easy for others to reproduce.
 
 ## Broader Impact
 
-- **Quora** · Contributed 3,500+ answers on mathematics and related
-  technical topics. Reached 4,000+ followers and was featured in
-  Quora Digest.
-- **Mathematics Stack Exchange** · 50+ contributions and the
-  Enthusiast badge.
+- [Quora](https://www.quora.com/profile/Awnon-Bhowmik) · 3,500+ answers,
+  4,000+ followers, and Top Writer in calculus, integration, and linear algebra.
+  Featured in Quora Digest.
+- [Mathematics Stack Exchange](https://math.stackexchange.com/users/515900/awnon-bhowmik) ·
+  50+ answers and the Enthusiast badge.
 
 ---
 
