@@ -68,31 +68,40 @@ modeling. I aim to make my analyses easy for others to reproduce.
 
 ## Broader Impact
 
-### Quora
-
-4.3k answers · 6.1k followers combined
-
-- Answers span calculus, linear algebra, number theory, and computer science
-- Top Writer in Calculus, Integration, Linear Algebra, and related subjects
-- Featured in Quora Digest
-- Recognized as a subject-matter authority by platform and community
-- Answers consistently upvoted and cited as reference material by students and educators
-
-[Old Quora profile](https://www.quora.com/profile/Awnon-Bhowmik) · [New Quora profile](https://www.quora.com/profile/%E0%A6%85%E0%A6%A8%E0%A6%A8-%E0%A6%AD%E0%A7%8C%E0%A6%AE%E0%A6%BF%E0%A6%95-Awnon-Bhowmik)
-
-<img src="https://awnon.netlify.app/outreach-logos/math-stack-exchange.webp" alt="Mathematics Stack Exchange logo" width="40">
-
-### Mathematics Stack Exchange
-
-66 answers · 28k reached
-
-- Answers span undergraduate and graduate mathematics
-- Addressed problems in real analysis, abstract algebra, number theory, and discrete mathematics
-- Engaged with both student and research-level questions, bridging theory and application
-- Received consistent upvotes and positive feedback from students and researchers worldwide
-- Contributions reflect depth aligned with academic research in pure and applied mathematics
-
-[Mathematics Stack Exchange profile](https://math.stackexchange.com/users/515900/awnon-bhowmik)
+<table>
+  <thead>
+    <tr>
+      <th align="left"><img src="https://awnon.netlify.app/outreach-logos/quora.webp" alt="" width="24" height="24"> Quora</th>
+      <th align="left"><img src="https://awnon.netlify.app/outreach-logos/math-stack-exchange.webp" alt="" width="24" height="24"> Mathematics Stack Exchange</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p><strong>4.3k answers · 6.1k followers combined</strong></p>
+        <ul>
+          <li>Answers span calculus, linear algebra, number theory, and computer science</li>
+          <li>Top Writer in Calculus, Integration, Linear Algebra, and related subjects</li>
+          <li>Featured in Quora Digest</li>
+          <li>Recognized as a subject-matter authority by platform and community</li>
+          <li>Answers consistently upvoted and cited as reference material by students and educators</li>
+        </ul>
+        <p><a href="https://www.quora.com/profile/Awnon-Bhowmik">Old Quora profile</a> · <a href="https://www.quora.com/profile/%E0%A6%85%E0%A6%A8%E0%A6%A8-%E0%A6%AD%E0%A7%8C%E0%A6%AE%E0%A6%BF%E0%A6%95-Awnon-Bhowmik">New Quora profile</a></p>
+      </td>
+      <td valign="top">
+        <p><strong>66 answers · 28k reached</strong></p>
+        <ul>
+          <li>Answers span undergraduate and graduate mathematics</li>
+          <li>Addressed problems in real analysis, abstract algebra, number theory, and discrete mathematics</li>
+          <li>Engaged with both student and research-level questions, bridging theory and application</li>
+          <li>Received consistent upvotes and positive feedback from students and researchers worldwide</li>
+          <li>Contributions reflect depth aligned with academic research in pure and applied mathematics</li>
+        </ul>
+        <p><a href="https://math.stackexchange.com/users/515900/awnon-bhowmik">Mathematics Stack Exchange profile</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
